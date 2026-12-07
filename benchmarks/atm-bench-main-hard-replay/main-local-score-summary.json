@@ -1,0 +1,11 @@
+{
+  "questions": 1013,
+  "qs_bounds": [
+    0.7638809035650101,
+    0.7747397387081494
+  ],
+  "pending_open": 11,
+  "official_model": "gpt-5-mini-2025-08-07",
+  "official_effort": "minimal",
+  "prediction_sha256": "68de375c318d24e28c7e6a7e4dce2f6c38916c5bc69ba6b45a3afb556512173d"
+}
